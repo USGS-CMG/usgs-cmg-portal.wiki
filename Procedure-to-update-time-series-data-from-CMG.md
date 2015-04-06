@@ -1,7 +1,7 @@
-* Log into geoport and use wget (wget is very slow and copies a lot of extra material.  there's probably a better way- SCP?) to copy files from stellwagen.  For example, to add a new experiment Fire Island 14:
+* Log into geoport and use wget (SCP would also work) to copy files from stellwagen.  For example, to add a new experiment Fire Island 14:
 ```
  cd /usgs/data2/emontgomery/stellwagen/Data
- wget --continue -A .nc -r -nH --cut-dirs=1 --no-parent http://stellwagen.er.usgs.gov/FIREISLAND14.html
+wget --continue -A .nc -r -nd  -nc  --no-parent http://stellwagen.er.usgs.gov/FIREISLAND14.html 
 ```
 
 * update the CSV file metadata, adding the new experiment info, then push to your fork:
