@@ -3,4 +3,5 @@ The USGS Woods Hole Coastal and Marine Science Center is working with the USGS C
 (http://www.axiomdatascience.com/maps/cmg/#module-search?p=proj3857&b=google_hybrid&q=&tagId=&page=)
 
 ## Contributing data to the portal
-[[Process to contribute model output to the portal]]
+* [[Procedure to contribute model output to the portal]]
+* [[Procedure to update time series data from CMG]]
