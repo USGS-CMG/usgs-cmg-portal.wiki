@@ -20,6 +20,7 @@ git pull upstream master
 ```
 * make sure you are in the Anaconda python ioos environment
 ```
+export PATH="/home/usgs/miniconda/bin:$PATH"
 source activate ioos
 ```
 * modify and run the python conversion script
