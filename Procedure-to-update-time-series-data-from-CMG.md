@@ -18,4 +18,11 @@ git push origin master
 ```
 git pull upstream master
 ```
-* modify and run `sh do_convert.sh`
+* make sure you are in the Anaconda python ioos environment
+```
+source activate ioos
+```
+* modify and run the python conversion script
+```
+sh do_convert.sh
+```
