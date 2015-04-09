@@ -24,7 +24,4 @@ export PATH="/home/usgs/miniconda/bin:$PATH"
 source activate ioos
 ```
 (**(ioos)** should be prepended to the prompt string if it's set)
-* modify and run the python conversion script
-```
-sh do_convert.sh
-```
+* run collect.py to do the conversion
