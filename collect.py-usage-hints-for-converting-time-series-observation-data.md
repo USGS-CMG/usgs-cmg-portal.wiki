@@ -20,7 +20,7 @@ The default location to put the downloaded files is the /download directory in t
 ```
 $python collect.py -p HURRIRENE_BB --folder ../../../tmp/HURRIRENE_BB --download -o ../../CF-1.6
 ```
-You **MUST** do a --download on each dataset initially because it adds a **project_name** global attribute containing the string in --projects to each file.  If that attribute isn't there, subsequent runs of collect.py using the --folder option will fail.  Therefore, if you have a local set of files that you want to convert, collect.py won't work until either you a) put the data on a TDS and use the --download option or b) add a -**project_name** attribute to each file.  
+You **MUST** do a --download on each dataset initially because it adds an **id** global attribute containing the string in --projects and filename_root to each file.  If that attribute isn't there, subsequent runs of collect.py using the --folder option will fail.  Therefore, if you have a local set of files that you want to convert, collect.py won't work until either you a) put the data on a TDS and use the --download option or b) add an **id** attribute to each file.  
 
 Since we've already downloaded HURRIRENE_BB, if we wanted to update the CF-1.6 by running a more recent version of collect.py, we can skip the --download and use the local folder we created in the previous step.
 ```
