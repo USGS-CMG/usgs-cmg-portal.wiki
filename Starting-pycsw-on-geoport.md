@@ -10,5 +10,7 @@ Run the `csw.wsgi` script:
 (ioos)usgs@gam:/home/rsignell$ cd /opt/pycsw
 (ioos)usgs@gam:/opt/pycsw$ nohup python csw.wsgi &
 ```
-
+And seems to be working:
+```
 http://geoport.whoi.edu/csw?service=CSW&version=2.0.2&request=GetCapabilities
+```
