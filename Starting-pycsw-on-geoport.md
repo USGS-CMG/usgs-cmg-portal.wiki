@@ -11,4 +11,4 @@ Run the `csw.wsgi` script:
 (ioos)usgs@gam:/opt/pycsw$ nohup python csw.wsgi &
 ```
 
-
+http://geoport.whoi.edu/csw?service=CSW&version=2.0.2&request=GetCapabilities
