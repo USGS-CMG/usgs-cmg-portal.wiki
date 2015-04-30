@@ -1,4 +1,4 @@
-Login as user "usgs", which sets the custom conda environment "ioos":
+Login as user "usgs", which sets the custom conda environment to "ioos":
 ```
 (ioos)rsignell@gam:~$ sudo su usgs
 [sudo] password for rsignell:
