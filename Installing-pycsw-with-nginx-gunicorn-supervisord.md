@@ -1,4 +1,4 @@
-**NGINX**:
+**Nginx**:
 ```
 (ioos)rsignell@gam:/opt/pycsw$ more /etc/nginx/sites-available/pycsw.conf
 upstream pycsw {
@@ -24,7 +24,7 @@ server {
 }
 ```
 
-**GUNICORN:**
+**Gunicorn:**
 ```
 (ioos)rsignell@gam:/opt/pycsw$ more gunicorn.conf
 import multiprocessing
@@ -57,7 +57,7 @@ autostart=true
 redirect_stderr=true
 ```
 
-**CSWAPP.PY**:
+**cswapp.py**:
 ```
 (ioos)rsignell@gam:/opt/pycsw$ more cswapp.py
 
