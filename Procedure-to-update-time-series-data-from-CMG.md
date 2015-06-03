@@ -1,4 +1,4 @@
-* Log into geoport and use wget (SCP would also work) to copy files from stellwagen.  For example, to add a new experiment Fire Island 14:
+* Log into geoport and use wget (SCP would also work) to copy files from stellwagen.  For example, to add a new experiment Fire Island 14 do the wget below.  If the data is already there, don't repeat the wget!
 ```
  cd /usgs/data2/emontgomery/stellwagen/Data
 wget --continue -A .nc -r -nd  -nc  --no-parent http://stellwagen.er.usgs.gov/FIREISLAND14.html 
