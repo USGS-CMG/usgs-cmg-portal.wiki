@@ -1,7 +1,10 @@
-## Set up a THREDDS server 
+## Set up a THREDDS Data Server 
+
 * Find someone with a THREDDS Data Server or [install your own](http://www.unidata.ucar.edu/software/thredds/current/tds/tutorial/).  It should take your system admin about 1-2 hours. 
 * Create an "all" catalog that includes a `datasetScan` aggregation that points to a top level folder under which will store your data files. See this [GIS Stackexchange answer](http://gis.stackexchange.com/questions/70919/setting-up-thredds-catalogs-for-ocean-model-data)
-## Add datasets to a THREDDS server
+
+## Add datasets to an existing THREDDS Data Server
+
 * For each simulation, drop your simulation files in a directory, and then just add an NcML file that starts with “00_dir” (e.g. “00_dir_roms.ncml”) to aggregate, standardize and describe the dataset: Here is a [sample ROMS NcML file](https://github.com/ESIPFed/cf-dataset-curator/blob/master/datasets/mvco_roms/00_dir_roms.ncml) 
 * If you want your data to end up in the portal, add “CMG_Portal” to the “project” attribute: 
 `<attribute name=“project” value=“CMG_Portal”/>`. See example [here](https://github.com/ESIPFed/cf-dataset-curator/blob/8879ee52ac520300c818abfcd239fc43d487dd3c/datasets/mvco_roms/00_dir_roms.ncml#L27)
