@@ -19,4 +19,4 @@ source activate ioos
 
 * before starting, you need .nc files in stellwagen/DATA
 
-* run collect.py to do the conversion- more info is [here](https://github.com/USGS-CMG/usgs-cmg-portal/wiki/collect.py usage)
+* run collect.py to do the conversion- more info is [here](https://github.com/USGS-CMG/usgs-cmg-portal/wiki/collect.py-usage-hints-for-converting-time-series-observation-data)
