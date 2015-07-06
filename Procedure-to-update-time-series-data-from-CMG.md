@@ -4,19 +4,11 @@
 wget --continue -A .nc -r -nd  -nc  --no-parent http://stellwagen.er.usgs.gov/FIREISLAND14.html 
 ```
 
-* update the CSV file metadata, adding the new experiment info, then push to your fork:
-```
-cd /usgs/data2/emontgomery/stellwagen/usgs-cmg-portal/woods_hole_obs_data
-vi project_metadata.csv
-git add project_metadata.csv
-git commit -m 'updated csv'  
-git push origin master
-```
-* submit a Pull Request (PR) from your fork to update the upstream repo at USGS-CMG
+* update the CSV file metadata with the git-hub GUI, adding the new experiment info.  Choose the SECOND option that says to issue a pull request, then save
 
-* check that your local conversion script is up to date
+* check that your local conversion script is up to date.  Note at this point guidance is NOT to fork the code into individual work areas, just pull.
 ```
-git pull upstream master
+git pull 
 ```
 * make sure you are in the Anaconda python ioos environment
 ```
@@ -24,4 +16,7 @@ export PATH="/home/usgs/miniconda/bin:$PATH"
 source activate ioos
 ```
 (**(ioos)** should be prepended to the prompt string if it's set)
-* run collect.py to do the conversion
+
+* before starting, you need .nc files in stellwagen/DATA
+
+* run collect.py to do the conversion- more info is [here](https://github.com/USGS-CMG/usgs-cmg-portal/wiki/collect.py usage)
