@@ -1,7 +1,7 @@
 * Log into geoport and use wget (SCP would also work) to copy files from stellwagen.  For example, to add a new experiment Fire Island 14 do the wget below.  If the data is already there, don't repeat the wget!
 ```
  cd /usgs/data2/emontgomery/stellwagen/Data
-wget --continue -A .nc -r -nd  -nc  --no-parent http://stellwagen.er.usgs.gov/FIREISLAND14.html 
+wget --continue -A .nc -r -l2 -nd -nc --no-parent http://stellwagen.er.usgs.gov/FIREISLAND14.html 
 ```
 
 * update the CSV file metadata with the git-hub GUI, adding the new experiment info.  Choose the SECOND option that says to issue a pull request, then save
