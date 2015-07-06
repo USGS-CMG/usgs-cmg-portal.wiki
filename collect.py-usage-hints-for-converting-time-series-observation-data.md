@@ -21,7 +21,7 @@ When this is complete, it will have put ALL the files into a directory called do
  python collect.py -p DIAMONDSHOALS --folder download -o ../../CF-1.6new
 ```
 
-IN some instances (saw a new experiment being added), you want to just download from one directory and convert that.  The command below downloads and converts the HURRIRENE_BB files.  The last column of the project_metadata.csv has the URL from which to get the data for the experiment directory listed in column 1. 
+In some instances (say a new experiment being added), you want to just download from one directory and convert that.  The command below downloads and converts the HURRIRENE_BB files.  The last column of the project_metadata.csv has the URL from which to get the data for the experiment directory listed in column 1. 
 ```
 python collect.py --projects HURRIRENE_BB --download --output=../../CF-1.6/
 ``` 
