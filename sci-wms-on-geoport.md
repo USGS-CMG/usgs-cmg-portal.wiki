@@ -6,7 +6,7 @@ Once the environment is activated, the requirements that sci-wms depends on can 
  `conda install sci-wms`
 because the conda `sci-wms` package is really just a meta-package that installed the required packages that `sci-wms ` depends on.  Unfortunately it's not possible to install `sci-wms` itself, as `sci-wms` has a deploy script with a lot of complex stuff going on so it was not possible to simply package it as a conda module. 
 
-To download the lastest `sci-wms`, follow the instructions here:
+To update to the latest `sci-wms`, follow the instructions here:
    http://sci-wms.github.io/sci-wms/docs/installation.html#updating
 ```
 rsignell@gam:~$ 
