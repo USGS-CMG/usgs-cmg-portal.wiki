@@ -1,3 +1,8 @@
+We are using pycsw from the ioos binstar/anaconda channel, in a custom conda environment:
+```
+conda create -n pycsw python=2.7 pycsw gunicorn 
+```
+
 restart the service:
 ```
 sudo supervisorctl  restart pycsw
