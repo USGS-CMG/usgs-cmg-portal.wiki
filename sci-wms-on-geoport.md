@@ -2,7 +2,10 @@ sci-wms is running on geoport at http://sci-wms.whoi.edu/wms
 
 The best way to install `sci-wms` would have been with with Docker, but unfortunately the OS and kernel version on geoport is too old to run Docker. 
 
-So `sci-wms` is running in a custom conda environment called `sci-wms`, which contains the requirements for `sci-wms`.  This can be activated by typing `source activate sci-wms`. 
+So `sci-wms` is running in a custom conda environment called `sci-wms`, which contains the requirements for `sci-wms`.  This can be activated by typing:
+```
+source activate sci-wms
+``` 
 
 Once the environment is activated, the requirements that sci-wms depends on can be updated by doing:
  `conda install sci-wms`
