@@ -1,5 +1,7 @@
 **collect.py** is a program to read EPIC format netcdf(3) files [grouped by the experiment in which they were collected] and convert them to CF-1.6 compliant (discrete samples) netcdf(4) files.  These output CF-1.6 files will be incorporated into the portal, and be harvested into the IOOS database.
 
+#### Ignored Files
+
 By default, the following experiment/sensor/file types are ignored and not converted:
 * Raw hourly data (files with `a1h` or `A1H` or `A1h` or `a1H`) - `8543sc-a1h.nc`
 * `lp` data (files with `alp`) - `3971-alp.nc`
