@@ -1,5 +1,11 @@
 **collect.py** is a program to read EPIC format netcdf(3) files [grouped by the experiment in which they were collected] and convert them to CF-1.6 compliant (discrete samples) netcdf(4) files.  These output CF-1.6 files will be incorporated into the portal, and be harvested into the IOOS database.
 
+By default, the following experiment/sensor/file types are ignored and not converted:
+* Raw hourly data (files with `a1h` or `A1H` or `A1h` or `a1H`) - `8543sc-a1h.nc`
+* `lp` data (files with `alp`) - `3971-alp.nc`
+* Burst variances (files with `*var-`) - `8545advbvar-cal.nc`
+* `b-cal` data (files with `b-cal.nc`) - `8545advb-cal.nc`
+
 Collect.py must have a file that provides experiment-level metadata.  The default name of this file is project_metadata.csv, and it should be in the same location as collect.py.  The columns must contain:
 * 1. Experiment Name [project_name]- string must match the directory name where the data files are (case sensitive)
 * 2. Scientist Name [contributor_name] - Name of the PI conducting the research
