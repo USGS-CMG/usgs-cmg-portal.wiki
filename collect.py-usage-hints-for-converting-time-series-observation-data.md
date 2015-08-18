@@ -7,6 +7,12 @@ By default, the following experiment/sensor/file types are ignored and not conve
 * `lp` data (files with `alp`) - `3971-alp.nc`
 * Burst variances (files with `*var-`) - `8545advbvar-cal.nc`
 * `b-cal` data (files with `b-cal.nc`) - `8545advb-cal.nc`
+* Files that **don't** follow the patterns:
+  * `*-a*`
+  * `*-A*`
+  * `*s-cal*`
+  * `*d-cal*`
+  * `*tide-cal*`
 
 Collect.py must have a file that provides experiment-level metadata.  The default name of this file is project_metadata.csv, and it should be in the same location as collect.py.  The columns must contain:
 * 1. Experiment Name [project_name]- string must match the directory name where the data files are (case sensitive)
