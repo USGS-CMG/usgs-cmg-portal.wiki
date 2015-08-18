@@ -3,16 +3,16 @@
 ##### Ignored Files
 
 By default, the following experiment/sensor/file types are ignored and not converted:
-* Raw hourly data (files with `a1h` or `A1H` or `A1h` or `a1H`) - `8543sc-a1h.nc`
-* `lp` data (files with `alp`) - `3971-alp.nc`
+* hourly averaged data (files with `a1h` or `A1H` or `A1h` or `a1H`) - `8543sc-a1h.nc`
+* low pass filtered data (files with `alp`) - `3971-alp.nc`
 * Burst variances (files with `*var-`) - `8545advbvar-cal.nc`
 * `b-cal` data (files with `b-cal`) - `8545advb-cal.nc`
 * Files that **don't** follow any of the patterns:
-  * `*-a*`
-  * `*-A*`
-  * `*s-cal*`
-  * `*d-cal*`
-  * `*tide-cal*`
+  * `*-a*`      (basic sample interval)
+  * `*-A*`      (")
+  * `*s-cal*`   (burst averages)
+  * `*d-cal*`   (aqd-cal, a few sgtid-cal files)
+  * `*tide-cal*` (seagauge tide files (burst averages)
 
 Collect.py must have a file that provides experiment-level metadata.  The default name of this file is project_metadata.csv, and it should be in the same location as collect.py.  The columns must contain:
 * 1. Experiment Name [project_name]- string must match the directory name where the data files are (case sensitive)
