@@ -7,7 +7,7 @@ By default, the following experiment/sensor/file types are ignored and not conve
 * `lp` data (files with `alp`) - `3971-alp.nc`
 * Burst variances (files with `*var-`) - `8545advbvar-cal.nc`
 * `b-cal` data (files with `b-cal`) - `8545advb-cal.nc`
-* Files that **don't** follow the patterns:
+* Files that **don't** follow any of the patterns:
   * `*-a*`
   * `*-A*`
   * `*s-cal*`
