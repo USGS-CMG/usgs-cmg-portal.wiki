@@ -6,7 +6,7 @@ By default, the following experiment/sensor/file types are ignored and not conve
 * Raw hourly data (files with `a1h` or `A1H` or `A1h` or `a1H`) - `8543sc-a1h.nc`
 * `lp` data (files with `alp`) - `3971-alp.nc`
 * Burst variances (files with `*var-`) - `8545advbvar-cal.nc`
-* `b-cal` data (files with `b-cal.nc`) - `8545advb-cal.nc`
+* `b-cal` data (files with `b-cal`) - `8545advb-cal.nc`
 * Files that **don't** follow the patterns:
   * `*-a*`
   * `*-A*`
