@@ -27,4 +27,6 @@ sudo supervisorctl start sciwms
 ```
 
 The log files are in
+```
 /home/usgs/python/sci-wms/logs
+```
