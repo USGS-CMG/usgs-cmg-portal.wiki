@@ -25,3 +25,6 @@ DJANGO_SETTINGS_MODULE="sciwms.settings.prod" python manage.py migrate  # takes 
 exit  #return to rsignell, who has sudo rights
 sudo supervisorctl start sciwms
 ```
+
+The log files are in
+/home/usgs/python/sci-wms/logs
