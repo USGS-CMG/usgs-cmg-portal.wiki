@@ -6,4 +6,4 @@ The USGS Woods Hole Coastal and Marine Science Center is working with the USGS C
 * [[Procedure to update time series data from CMG]]
 
 ## Problems?  Suggestions?
-* State your problem or suggest an enhancement on the issues page](https://github.com/USGS-CMG/usgs-cmg-portal/issues)
+* State your problem or suggest an enhancement on the [issues page](https://github.com/USGS-CMG/usgs-cmg-portal/issues)
