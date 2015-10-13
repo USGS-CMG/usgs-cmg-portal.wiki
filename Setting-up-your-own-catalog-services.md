@@ -1,4 +1,4 @@
-Wanna be one of the cool kids using catalog-driven workflows?  
+[Catalog-driven workflows are awesome](https://speakerdeck.com/rsignell/catalog-driven-reproducible-workflows-for-ocean-science).  See the [video presentation](https://esipfed.webex.com/esipfed/ldr.php?RCID=c3ece329915705e77f48c6da0ecc2204) (start at the 12:30 mark)
 ![let's do this](https://crunchyhotmamadotcom.files.wordpress.com/2013/05/lets-do-this.jpg)
 
 * Identify the THREDDS catalogs you want to harvest data from.
