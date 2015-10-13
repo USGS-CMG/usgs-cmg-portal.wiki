@@ -1,3 +1,6 @@
+Wanna be one of the cool kids using catalog-driven workflows?  
+![let's do this](https://crunchyhotmamadotcom.files.wordpress.com/2013/05/lets-do-this.jpg)
+
 * Identify the THREDDS catalogs you want to harvest data from.
 * If they are all from THREDDS Data Servers with ISO metadata services enabled, you can set up a scripts like this:
 https://github.com/USGS-CMG/usgs-cmg-portal/blob/master/catalog_harvest/get_ncml_daily_iso.py
