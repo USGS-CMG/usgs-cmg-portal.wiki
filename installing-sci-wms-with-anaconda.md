@@ -1,4 +1,9 @@
-
+Removing my existing sci-wms environment, sci-wms installation and starting fresh:
+```
+sudo rm -rf /home/usgs/miniconda/envs/sci-wms
+sudo rm -rf /home/usgs/python/sci-wms
+```
+Installing using Conda:
 ```
 # execute as user with sudo rights 
 sudo supervisorctl start sciwms
