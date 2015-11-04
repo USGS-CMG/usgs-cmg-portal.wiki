@@ -17,10 +17,8 @@ source activate sci-wms
 cd /home/usgs/python
 git clone https://github.com/sci-wms/sci-wms.git
 cd sci-wms
-conda install anaconda-client
-conda install --file requirements.txt
-conda install --file requirements-prod.txt
-conda install --file requirements-test.txt
+# install the sci-wms requirements from conda
+conda install sci-wms
 
 # downgrade libspatialindex from 1.8.5 to 1.8.0
 conda install --channel rustychris libspatialindex==1.8.0
