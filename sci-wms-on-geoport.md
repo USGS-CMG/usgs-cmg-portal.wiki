@@ -20,6 +20,7 @@ sudo su - usgs
 cd /home/usgs/python/sci-wms
 git pull
 source activate sci-wms  # use the sci-wms python environment
+conda update sci-wms
 DJANGO_SETTINGS_MODULE="sciwms.settings.prod" python manage.py migrate  # takes a while
 exit  #return to rsignell, who has sudo rights
 sudo supervisorctl start sciwms
