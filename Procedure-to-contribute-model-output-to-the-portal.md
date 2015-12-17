@@ -4,11 +4,17 @@ For each simulation that appears on the portal, you need: (1) some NetCDF files 
 
 For ROMS datasets, you can use use the [yaml2roms](https://github.com/USGS-CMG/yaml2ncml) python script to generate the NcML, using a YAML text file as input.  Editing the YAML is simpler than editing the NcML directly because don't have to edit attributes for multiple variables.  You want the name of the resulting NcML file to start `00_dir` and end with `.ncml`, like `00_dir_roms.ncml`.  Here's an [example YAML file](https://github.com/USGS-CMG/yaml2ncml/blob/master/yaml2ncml/tests/roms.yaml) and the [ROMS NcML file](https://github.com/USGS-CMG/yaml2ncml/blob/master/yaml2ncml/tests/test6.ncml) that results.
 
-`yaml2roms` is already installed on geoport and clay as part of the IOOS python environment.  To use this environment, add this line to your `.bashrc` on clay:
+`yaml2roms` is already installed on geoport and clay as part of the IOOS python environment.  To make this your default environment when you login to clay and/or geoport, add this line to your `.bashrc`:
 ```
-(IOOS)zdefne@clay:~$ more ~/.bashrc
 export PATH=/home/usgs/miniconda/bin:$PATH && source activate IOOS
 ```
+Then try logging out and back in, and you should see something like this:
+```
+discarding /home/usgs/miniconda/bin from PATH
+prepending /home/usgs/miniconda/envs/IOOS/bin to PATH
+(IOOS)rsignell@clay:~$
+```
+which means that you are using the IOOS environment. 
 
 Add the catalog that your NcML file is in to the [list of thredds catalogs](https://github.com/USGS-CMG/usgs-cmg-portal/blob/master/catalog_harvest/get_ncml_daily_iso.py#L12-L15) harvested by the catalog database.  To do this, click the pen icon to edit, make your changes, and then click the button at the bottom of the page to submit a pull request.  
 
