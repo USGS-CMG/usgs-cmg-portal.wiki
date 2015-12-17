@@ -10,4 +10,15 @@ For ROMS datasets, you can use use the [yaml2roms](https://github.com/USGS-CMG/y
 export PATH=/home/usgs/miniconda/bin:$PATH && source activate IOOS
 ```
 
-* Add the catalog that your NcML file is in to the [list of thredds catalogs](https://github.com/USGS-CMG/usgs-cmg-portal/blob/master/catalog_harvest/get_ncml_daily_iso.py#L12-L15) harvested by the catalog database.  To do this, click the pen icon to edit, make your changes, and then click the button at the bottom of the page to submit a pull request.  Your data will appear after your modification to the catalog has been approved (your pull request has been accepted).  
+Add the catalog that your NcML file is in to the [list of thredds catalogs](https://github.com/USGS-CMG/usgs-cmg-portal/blob/master/catalog_harvest/get_ncml_daily_iso.py#L12-L15) harvested by the catalog database.  To do this, click the pen icon to edit, make your changes, and then click the button at the bottom of the page to submit a pull request.  
+
+When the pull request has been accepted, the python script on geoport then needs to be updated:
+```
+ssh geoport.whoi.edu
+sudo su - usgs
+cd /opt/pycsw/usgs-cmg-portal
+git pull
+```
+
+The python script currently runs each hour at 20 past the hour.   If everything is successful, there should be new iso metadata records that appear in `/usgs/data0/iso/iso_records`, and also in the pycsw database. 
+
