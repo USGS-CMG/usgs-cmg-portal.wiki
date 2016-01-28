@@ -2,7 +2,9 @@
 
 For each simulation that appears on the portal, you need: (1) some NetCDF files in a directory, and (2) an NcML file that starts with “00_dir” (e.g. “00_dir_roms.ncml”) to aggregate, standardize and describe the dataset.
 
-For ROMS datasets, you can use use the [yaml2roms](https://github.com/USGS-CMG/yaml2ncml) python script to generate the NcML, using a YAML text file as input.  Editing the YAML is simpler than editing the NcML directly because don't have to edit attributes for multiple variables.  You want the name of the resulting NcML file to start `00_dir` and end with `.ncml`, like `00_dir_roms.ncml`.  Here's an [example YAML file](https://github.com/USGS-CMG/yaml2ncml/blob/master/yaml2ncml/tests/roms.yaml) and the [ROMS NcML file](https://github.com/USGS-CMG/yaml2ncml/blob/master/yaml2ncml/tests/test6.ncml) that results. Use **white space** instead of **tab stop** in your YAML file. 
+For ROMS datasets, you can use use the [yaml2roms](https://github.com/USGS-CMG/yaml2ncml) python script to generate the NcML, using a YAML text file as input.  Editing the YAML is simpler than editing the NcML directly because don't have to edit attributes for multiple variables.  You want the name of the resulting NcML file to start `00_dir` and end with `.ncml`, like `00_dir_roms.ncml`.  Here's an [example YAML file](https://github.com/USGS-CMG/yaml2ncml/blob/master/yaml2ncml/tests/roms.yaml) and the [ROMS NcML file](https://github.com/USGS-CMG/yaml2ncml/blob/master/yaml2ncml/tests/test6.ncml) that results. 
+
+**Important**: Use **white space** instead of **tabs** to indent the fields in your YAML file. 
 
 `yaml2roms` is already installed on geoport and clay as part of the IOOS python environment.  To make this your default environment when you login to clay and/or geoport, add this line to your `.bashrc`:
 ```
