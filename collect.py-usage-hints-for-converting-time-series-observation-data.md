@@ -52,3 +52,8 @@ In the case above, since we've already downloaded HURRIRENE_BB, if we wanted to 
 python collect.py -p HURRIRENE_BB --folder ../../../tmp/HURRIRENE_BB -o ../../CF-1.6
 ```
 
+In situations where one file needs to be repaired, as was the case of MBAY_LT/7172sbe-a.nc, you can use -l to specify a single file.  In this case, the original file in Data had bad times in the 1st 14 samples, and replacing it with the version from stellwagen was all that was needed.  Then I needed to update the version in download too.  This command will do that.
+```
+python collect.py -p MBAY_LT -l 7172sbe-a.nc --download -o ../../CF-1.6 
+```
+
