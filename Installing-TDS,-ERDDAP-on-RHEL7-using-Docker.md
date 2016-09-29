@@ -11,8 +11,8 @@ enabled=1
 gpgcheck=1
 gpgkey=https://yum.dockerproject.org/gpg
 EOF
-```
-sudo yum install docker-engine
-sudo service docker start
-sudo systemctl enable docker  #enable on reboot
+
+$sudo yum install docker-engine
+$sudo service docker start
+$sudo systemctl enable docker  #enable on reboot
 ```
