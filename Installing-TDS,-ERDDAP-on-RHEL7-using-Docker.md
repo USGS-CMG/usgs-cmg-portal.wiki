@@ -27,6 +27,6 @@ docker rm -rf tds  # remove generic container
 
 docker run -d --name tds -v /home/rsignell/docker/tds:/opt/tomcat/content/thredds -v /home/rsignell/data:/home/rsignell/data -p 80:8080 axiom/docker-thredds:5.0
 
-
+docker pull axiom/docker-thredds:5.0 #re-download for updates
 
 ```
