@@ -23,7 +23,7 @@ docker run -d --name tds -p 80:8080 axiom/docker-thredds:5.0  # run generic tds
 
 docker cp tds:/opt/tomcat/content/thredds/threddsConfig.xml /home/rsignell/tds  # copy over config file
 
-docker rm -rf tds  # remove generic container
+docker rm -f tds  # remove generic container
 
 docker run -d --name tds -v /home/rsignell/docker/tds:/opt/tomcat/content/thredds -v /home/rsignell/data:/home/rsignell/data -p 80:8080 axiom/docker-thredds:5.0
 
