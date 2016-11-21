@@ -8,17 +8,17 @@ Here's an [example YAML file](https://github.com/USGS-CMG/yaml2ncml/blob/master/
 
 **Important**: Use **white space** instead of **tabs** to indent the fields in your YAML file. 
 
-`yaml2roms` is already installed on geoport and clay as part of the IOOS python environment.  To make this your default environment when you login to clay and/or geoport, add this line to your `.bashrc`:
+`yaml2roms` is already installed on geoport and clay as part of the ioos python environment.  To make this your default environment when you login to clay and/or geoport, add this line to your `.bashrc`:
 ```
-export PATH=/home/usgs/miniconda/bin:$PATH && source activate IOOS
+export PATH=/home/usgs/miniconda/bin:$PATH && source activate ioos
 ```
 Then try logging out and back in, and you should see something like this:
 ```
 discarding /home/usgs/miniconda/bin from PATH
-prepending /home/usgs/miniconda/envs/IOOS/bin to PATH
-(IOOS)rsignell@clay:~$
+prepending /home/usgs/miniconda/envs/ioos/bin to PATH
+(ioos)rsignell@clay:~$
 ```
-which means that you are using the IOOS environment. 
+which means that you are using the ioos environment. 
 
 Add the catalog that your NcML file is in to the [list of thredds catalogs](https://github.com/USGS-CMG/usgs-cmg-portal/blob/master/catalog_harvest/get_ncml_daily_iso.py#L12-L15) harvested by the catalog database.  To do this, click the pen icon to edit, make your changes, and then click the button at the bottom of the page to submit a pull request.  
 
