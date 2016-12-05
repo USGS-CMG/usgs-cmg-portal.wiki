@@ -10,12 +10,12 @@ wget --continue -A .nc -r -l2 -nd -nc --no-parent http://stellwagen.er.usgs.gov/
 ```
 git pull 
 ```
-* make sure you are in the Anaconda python ioos environment
+* make sure you are in the Anaconda python CONVERT_WH environment; NOT ioos!!!!
 ```
 export PATH="/home/usgs/miniconda/bin:$PATH"
-source activate ioos
+source activate CONVERT-WH
 ```
-(**(ioos)** should be prepended to the prompt string if it's set)
+(**(CONVERT-WH)** should be pre-pended to the prompt string if it's set)
 
 * before starting, you need .nc files in stellwagen/DATA
 
