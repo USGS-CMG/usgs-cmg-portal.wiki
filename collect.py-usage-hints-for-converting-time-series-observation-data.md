@@ -39,7 +39,7 @@ In some instances (say a new experiment being added), you want to just download 
 ```
 python collect.py --projects HURRIRENE_BB --download --output=../../CF-1.6/
 ``` 
-The default location to put the downloaded files is the /download directory in the cwd.  If we use this we get all the files we've ever collected in that directory.  To retain our directory structure, a command like this puts the EPIC data in ../../../tmp/HURRIRENE_BB (a location not in the datasetScan path), and the CF output in ../../CF-1.6 (where it will make a subdirectory of the project_name).
+The default location to put the downloaded files is the /download directory in the cwd.  If we use this we get all the files we've ever collected in that directory.  To retain our directory structure, a command like this puts the EPIC data in ../../../tmp/HURRIRENE_BB (a location not in the datasetScan path), and the CF output in ../../CF-1.6 (where it will make a subdirectory of the project_name).  Do not include the experiment directory name in the -o section or you'll get an output directory structure like CF-1.6/RCNWR/RCNWR; not what we want!
  ```
 $python collect.py -p HURRIRENE_BB --folder ../../../tmp/HURRIRENE_BB --download -o ../../CF-1.6
 ``` 
