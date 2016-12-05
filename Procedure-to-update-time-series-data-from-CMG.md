@@ -15,7 +15,7 @@ git pull
 export PATH="/home/usgs/miniconda/bin:$PATH"
 source activate CONVERT-WH
 ```
-(**(CONVERT-WH)** should be pre-pended to the prompt string if it's set)
+**(CONVERT-WH)** should be pre-pended to the prompt string if it's been set successfully.
 
 * before starting, you need .nc files in stellwagen/DATA
 
