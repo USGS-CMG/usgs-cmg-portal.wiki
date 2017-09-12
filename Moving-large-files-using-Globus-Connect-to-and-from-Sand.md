@@ -27,5 +27,5 @@ then modify the `~/.globusonline/lta/config-paths` file to specify additional di
 ```
 You should now be able to transfer files from local machine to Sand, and from Sand to Yeti.   You cannot transfer files directly from local machine to Yeti, since the free globus account does not allow connections between two globus personal connect endpoints. 
 
-
-
+This is a good resource:
+https://www.osc.edu/resources/getting_started/howto/howto_transfer_files_using_globus_connect
