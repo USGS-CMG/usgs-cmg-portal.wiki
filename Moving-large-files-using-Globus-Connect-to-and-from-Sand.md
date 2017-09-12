@@ -1,4 +1,4 @@
-To move large files to and from Sand without using the WHOI TIC connection:
+To move large files to and from Sand without using the WHSC TIC connection:
 
 * Create a [Globus Online ID](https://www.globusid.org/create).   Use your usgs.gov address for sign up.
 * Go to [Globus Connect Personal](https://www.globus.org/globus-connect-personal), and login using your Globus Online ID (don't choose an organization).
