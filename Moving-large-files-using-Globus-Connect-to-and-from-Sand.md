@@ -31,4 +31,5 @@ This is a good resource:
 https://www.osc.edu/resources/getting_started/howto/howto_transfer_files_using_globus_connect
 
 To learn more about Globus watch this short demo:
+
 https://www.youtube.com/watch?v=JQ1bMA32P8g
