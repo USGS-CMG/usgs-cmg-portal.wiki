@@ -8,7 +8,7 @@ Here's an [example YAML file](https://github.com/USGS-CMG/yaml2ncml/blob/master/
 
 **Important**: Use **white space** instead of **tabs** to indent the fields in your YAML file. 
 
-`yaml2roms` is already installed on geoport and clay as part of the ioos python environment.  To make this your default environment when you login to clay and/or geoport, add this line to your `.bashrc`:
+`yaml2ncml` is already installed on geoport and clay as part of the ioos python environment.  To make this your default environment when you login to clay and/or geoport, add this line to your `.bashrc`:
 ```
 export PATH=/home/usgs/miniconda/bin:$PATH && source activate IOOS
 ```
