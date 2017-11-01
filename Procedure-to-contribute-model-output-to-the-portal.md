@@ -24,9 +24,9 @@ Add the catalog that your NcML file is in to the [list of thredds catalogs](http
 
 Once your pull request is accepted by the administrator, the python script on geoport will be updated:
 ```
-ssh geoport.whoi.edu
-sudo su - usgs
-cd /opt/pycsw/usgs-cmg-portal
+ssh gamone.whoi.edu
+sudo su - rsignell
+cd /opt/docker/harvest/usgs-cmg-portal
 git pull
 ```
 
