@@ -30,5 +30,5 @@ cd /opt/docker/harvest/usgs-cmg-portal
 git pull
 ```
 
-The python script currently runs each hour at 20 past the hour.   If everything is successful, there should be new iso metadata records that appear in `/usgs/data0/iso/iso_records`, and also in the pycsw database. 
+The python script currently runs each hour at 5 minutes past the hour.   If everything is successful, there should be new iso metadata records that appear in `/opt/docker/pycsw/force/iso_records`, and also in the pycsw database. 
 
