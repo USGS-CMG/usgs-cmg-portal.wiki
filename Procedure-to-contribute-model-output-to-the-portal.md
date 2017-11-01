@@ -22,7 +22,7 @@ which means that you are using the ioos environment.
 
 Add the catalog that your NcML file is in to the [list of thredds catalogs](https://github.com/USGS-CMG/usgs-cmg-portal/blob/master/catalog_harvest/get_ncml_daily_iso.py#L12-L15) harvested by the catalog database.  To do this, click the pen icon to edit, make your changes, and then click the button at the bottom of the page to submit a pull request.  
 
-Once your pull request accepted by the administrator, the python script on geoport will be updated:
+Once your pull request is accepted by the administrator, the python script on geoport will be updated:
 ```
 ssh geoport.whoi.edu
 sudo su - usgs
