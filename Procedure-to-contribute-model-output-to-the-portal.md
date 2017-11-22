@@ -8,7 +8,7 @@ Here's an [example YAML file](https://github.com/USGS-CMG/yaml2ncml/blob/master/
 
 **Important**: Use **white space** instead of **tabs** to indent the fields in your YAML file. 
 
-`yaml2ncml` is already installed on geoport and clay as part of the ioos python environment.  To make this your default environment when you login to clay and/or geoport, add this line to your `.bashrc`:
+`yaml2ncml` is already installed on geoport and sand as part of the ioos python environment.  To make this your default environment when you login to sand and/or geoport, add this line to your `.bashrc`:
 ```
 export PATH=/home/usgs/miniconda/bin:$PATH && source activate IOOS
 ```
@@ -16,7 +16,7 @@ Then try logging out and back in, and you should see something like this:
 ```
 discarding /home/usgs/miniconda/bin from PATH
 prepending /home/usgs/miniconda/envs/IOOS/bin to PATH
-(ioos)rsignell@clay:~$
+(ioos)rsignell@sand:~$
 ```
 which means that you are using the ioos environment. 
 
