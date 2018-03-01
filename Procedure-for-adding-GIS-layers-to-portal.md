@@ -1,7 +1,7 @@
 * Upload GIS layer to ScienceBase, creating a new "item".  ScienceBase will add WMS and ESRI Rest services to the item. 
 * Download the ISO metadata for the item, for example here via the ISO link here:
 https://www.sciencebase.gov/catalog/item/57fe81fbe4b0824b2d148389
-* Put the ISO metadata record in this folder on geoport:/usgs/data0/iso/iso_records/gis
+* Put the ISO metadata record in this folder on `gamone.whoi.edu:/opt/docker/pycsw/store/iso_records/gis`
 * Edit the ISO record to add the CMG_Portal as a project, like this:
 ```
      <gmd:descriptiveKeywords>
