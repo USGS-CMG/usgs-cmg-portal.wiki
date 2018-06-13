@@ -4,7 +4,7 @@ The USGS Woods Hole Coastal and Marine Science Center is working with the USGS C
 ## Contributing data to the portal
 * [[Procedure to contribute model output to the portal]]
 * [[Procedure to update time series data from CMG]]
-* [[Procedure for adding GIS layers to portal]]
+* [[Procedure to add GIS layers to portal]]
 
 ## Problems?  Suggestions?
 * State your problem or suggest an enhancement on the [issues page](https://github.com/USGS-CMG/usgs-cmg-portal/issues)
