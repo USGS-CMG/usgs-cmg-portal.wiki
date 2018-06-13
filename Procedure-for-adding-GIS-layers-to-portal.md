@@ -2,7 +2,7 @@
 * Download the ISO metadata for the item, for example here via the ISO link here:
 https://www.sciencebase.gov/catalog/item/57fe81fbe4b0824b2d148389
 * Put the ISO metadata record in this folder on `gamone.whoi.edu:/opt/docker/pycsw/store/iso_records/gis`
-* Edit the ISO record to add the CMG_Portal as a project, like this:
+* Edit the ISO record to add the <descriptiveKeywords> field with thee value "CMG_Portal" and the keyword type "project".
 ```
      <gmd:descriptiveKeywords>
         <gmd:MD_Keywords>
