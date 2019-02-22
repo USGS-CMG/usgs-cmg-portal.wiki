@@ -3,7 +3,15 @@ For each simulation that appears on the portal, you need:
 1. An NcML file that starts with “00_dir” (e.g. “00_dir_roms.ncml”) to aggregate, standardize and describe the dataset
 2. NetCDF output files in a directory
 
-For ROMS datasets, you can use a python script to generate the NcML from a YAML text file as input.  Editing the YAML is simpler than editing the NcML directly because you don't have to edit attributes for multiple variables. Here's the link to the [yaml2ncml page](https://github.com/USGS-CMG/yaml2ncml), and an [example YAML file](https://github.com/USGS-CMG/yaml2ncml/blob/master/tests/roms_0.yaml) used to create a [ROMS NcML file](https://github.com/USGS-CMG/yaml2ncml/blob/master/tests/base_roms_test.ncml).
+For ROMS datasets, you can use a python script to generate the NcML from a YAML text file as input.  Editing the YAML is simpler than editing the NcML directly because you don't have to edit attributes for multiple variables. YAML file includes the following sections 
+* id 
+* title
+* summary
+* project
+* contacts
+* variables (to display on the portal)
+
+and more to provide the required metadata for the model output. Here's the link to the [yaml2ncml page](https://github.com/USGS-CMG/yaml2ncml), and an [example YAML file](https://github.com/USGS-CMG/yaml2ncml/blob/master/tests/roms_0.yaml) used to create a [ROMS NcML file](https://github.com/USGS-CMG/yaml2ncml/blob/master/tests/base_roms_test.ncml). You can use this YAML file as a template to populate your own YAML file.
 
 Note:
 1. Use **white space** instead of tabs to indent the fields in your YAML file. 
