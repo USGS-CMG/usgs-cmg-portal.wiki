@@ -1,3 +1,5 @@
+# Adding new data files
+
 logon to gamone and set the environment:
 ```
 ssh rsignell@gamone.whoi.edu
@@ -13,3 +15,31 @@ run the script:
 ```
 nice python nc_to_datasetsXml-batch.py >& foo.log &
 ```
+
+# Adding variables 
+
+## Option 1: run `GenerateDatasetsXml.sh` to generate a new XML snippet
+Log in to the container
+```
+$ docker exec -it erddap bash
+```
+then execute
+```
+$ cd /usr/local/tomcat/webapps/erddap/WEB-INF
+$ bash GenerateDatasetsXml.sh
+```
+answering the questions. Then you'll get an XML snippet at `/opt/docker/erddap/data/logs/GenerateDatasetsXml.out`. You can then move that XML file to the appropriate directory (i.e. in `/opt/docker/erddap/xml_parts/<YOUR_DIR>`). 
+
+## Option 2: Edit the existing XML file directly
+Edit `/opt/docker/erddap/xml_parts/<YOUR_DIR>/<YOUR_FILE>.xml` and add new `<dataVariable>` elements, using the existing elements as a template. 
+
+## Both options
+After completing either option 1 or option 2 above, look at the script `/opt/docker/erddap/do_cat` and make sure it's looking in the appropriate directories and getting the correct XML files. Then run the script
+```
+$ bash do_cat
+```
+from its directory. This will create the new `datasets.xml` file, which will be read by ERDDAP. If you don't want to wait until the next refresh, you can touch a file to force a reload
+```
+$ touch /opt/docker/erddap/data/hardFlag/<YOUR_DATASET_ID>  
+```
+
