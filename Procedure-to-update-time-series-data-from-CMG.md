@@ -10,10 +10,12 @@ wget --continue -A .nc -r -l2 -nd -nc --no-parent http://stellwagen.er.usgs.gov/
 ```
 git pull 
 ```
-* make sure you are in the Anaconda python CONVERT_WH environment; NOT ioos!!!!
+* make sure you are in the Anaconda python CONVERT_WH environment; NOT ioos!!!! If the program can't find cf_units, activate CONVERT_waves instead.
 ```
 export PATH="/home/usgs/miniconda/bin:$PATH"
-source activate CONVERT-WH
+source activate CONVERT-WH 
+or
+source activate CONVERT-waves
 ```
 **(CONVERT-WH)** should be pre-pended to the prompt string if it's been set successfully.
 
