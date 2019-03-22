@@ -1,4 +1,13 @@
-## Add datasets to an existing THREDDS Data Server
+### 1. Move your files to the usgs/Projects folder
+Locate the usgs/Projects folder on the server and create a folder for your model output release. Move your model output to be published. See this example [this example](http://geoport.whoi.edu/thredds/sand/usgs/Projects/BBLEH/run076/catalog.html) for types of files required for reprodcucibility. 
+* input
+* his/avg folder
+* forcings folders
+* initial
+* grid
+* ncml file (see next step)
+
+### 2. Add datasets to an existing THREDDS Data Server
 For each simulation that appears on the portal, you need: 
 1. An NcML file that starts with “00_dir” (e.g. “00_dir_roms.ncml”) to aggregate, standardize and describe the dataset
 2. NetCDF output files in a directory
@@ -17,7 +26,7 @@ Note:
 1. Use **white space** instead of tabs to indent the fields in your YAML file. 
 2. You want the name of the resulting NcML file to start `00_dir` and end with `.ncml`, like `00_dir_roms.ncml`.  
 
-## Running yaml2ncml remotely
+#### Running yaml2ncml remotely
 You can install `yaml2ncml` locally following the instructions on the [yaml2ncml page](https://github.com/USGS-CMG/yaml2ncml). Alternatively, you can do this remotely following the steps here.
 
 `yaml2ncml` is already installed on geoport and sand as part of the ioos python environment.  To make this your default environment when you login to sand and/or geoport, add this line to your `.bashrc`:
@@ -32,7 +41,9 @@ prepending /home/usgs/miniconda/envs/IOOS/bin to PATH
 ```
 which means that you are using the ioos environment, and you can run the ``yaml2ncml`` command. 
 
-## Add your simulation to the catalog of simulations
+### 3. Add your simulation to the catalog of simulations
+This is an extra step to follow if for some reason you cannot place your files under the usgs/Projects folder. 
+
 Add the catalog that your NcML file is in to the [list of thredds catalogs](https://github.com/USGS-CMG/usgs-cmg-portal/blob/master/catalog_harvest/get_ncml_daily_iso.py#L12-L15) harvested by the catalog database.  To do this, click the pen icon to edit, make your changes, and then click the button at the bottom of the page to submit a pull request.  
 
 Once your pull request is accepted by the administrator, the python script on geoport will be updated:
