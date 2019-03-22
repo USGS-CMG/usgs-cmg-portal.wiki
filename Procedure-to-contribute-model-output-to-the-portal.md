@@ -1,5 +1,5 @@
 ### 1. Move your files to the usgs/Projects folder
-Locate the usgs/Projects folder on the server and create a folder for your model output release. Move your model output to be published. See this example [this example](http://geoport.whoi.edu/thredds/sand/usgs/Projects/BBLEH/run076/catalog.html) for types of files required for reprodcucibility. 
+Locate the usgs/Projects folder on the server and create a folder for your model output release. Move your model output to be published. See [this example](http://geoport.whoi.edu/thredds/sand/usgs/Projects/BBLEH/run076/catalog.html) for types of files required for reprodcucibility. 
 * input
 * his/avg folder
 * forcings folders
