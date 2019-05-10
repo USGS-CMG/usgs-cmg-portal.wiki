@@ -28,7 +28,12 @@ then execute
 $ cd /usr/local/tomcat/webapps/erddap/WEB-INF
 $ bash GenerateDatasetsXml.sh
 ```
-answering the questions. Then you'll get an XML snippet at `/opt/docker/erddap/data/logs/GenerateDatasetsXml.out`. You can then move that XML file to the appropriate directory (i.e. in `/opt/docker/erddap/xml_parts/<YOUR_DIR>`). 
+answering the questions. 
+
+### Suggested responses
+- Which EDDType (default="EDDGridFromDap"): `EDDTableFromMultidimNcFiles`
+
+Then you'll get an XML snippet at `/opt/docker/erddap/data/logs/GenerateDatasetsXml.out`. You can then move that XML file to the appropriate directory (i.e. in `/opt/docker/erddap/xml_parts/<YOUR_DIR>`). 
 
 ## Option 2: Edit the existing XML file directly
 Edit `/opt/docker/erddap/xml_parts/<YOUR_DIR>/<YOUR_FILE>.xml` and add new `<dataVariable>` elements, using the existing elements as a template. 
@@ -42,4 +47,3 @@ from its directory. This will create the new `datasets.xml` file, which will be 
 ```
 $ touch /opt/docker/erddap/data/hardFlag/<YOUR_DATASET_ID>  
 ```
-
