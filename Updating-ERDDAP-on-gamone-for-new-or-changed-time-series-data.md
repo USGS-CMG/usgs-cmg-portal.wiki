@@ -33,7 +33,7 @@ answering the questions.
 ### Suggested responses
 - Which EDDType (default="EDDGridFromDap"): `EDDTableFromMultidimNcFiles`
 
-Then you'll get an XML snippet at `/opt/docker/erddap/data/logs/GenerateDatasetsXml.out`. You can then move that XML file to the appropriate directory (i.e. in `/opt/docker/erddap/xml_parts/<YOUR_DIR>`). 
+Then you'll get an XML snippet at `/opt/docker/erddap/data/logs/GenerateDatasetsXml.out`. After logging out of the Docker container, you can then move that XML file to the appropriate directory (i.e. in `/opt/docker/erddap/xml_parts/<YOUR_DIR>`). 
 
 ## Option 2: Edit the existing XML file directly
 Edit `/opt/docker/erddap/xml_parts/<YOUR_DIR>/<YOUR_FILE>.xml` and add new `<dataVariable>` elements, using the existing elements as a template. 
