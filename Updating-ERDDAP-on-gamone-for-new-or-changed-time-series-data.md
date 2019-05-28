@@ -16,7 +16,7 @@ run the script:
 nice python nc_to_datasetsXml-batch.py >& foo.log &
 ```
 
-# Adding variables 
+# Adding variables or new data files
 
 ## Option 1: run `GenerateDatasetsXml.sh` to generate a new XML snippet
 Log in to the container
@@ -47,3 +47,7 @@ from its directory. This will create the new `datasets.xml` file, which will be 
 ```
 $ touch /opt/docker/erddap/data/hardFlag/<YOUR_DATASET_ID>  
 ```
+
+# Adding the THREDDS catalog link to be harvested by the CSW
+
+Edit the [non-NcML list of catalogs](https://github.com/USGS-CMG/usgs-cmg-portal/blob/master/catalog_harvest/get_daily_iso.py#L33-L35). Make the change (quickest to do so via the web interface; click the pencil icon) and submit a pull request. 
