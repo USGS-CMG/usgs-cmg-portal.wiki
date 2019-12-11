@@ -2,9 +2,9 @@
 
 logon to gamone and set the environment:
 ```
-ssh rsignell@gamone.whoi.edu
-cd /opt/docker/gamone/erddap
-source activate IOOS
+ssh gamone.whoi.edu
+cd /opt/docker/erddap
+source activate IOOS # or ensure your python environment has all the necessary modules installed
 ```
 edit the python script `nc_to_datasetsXml-batch.py` changing lines:
 ```
