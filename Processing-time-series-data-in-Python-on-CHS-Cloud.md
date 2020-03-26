@@ -19,3 +19,6 @@
    ncfile = fsspec.open('s3://pangeo-s3-demo-bucket/rsignell/testing/2651-A.cdf')
    ds_bucket = xr.open_dataset(ncfile.open())
    ```
+   You can move data to the Pangeo bucket using the AWS console.  Go at http://awsconsole.chs.usgs.gov, select the radio button that says "adfs-pangeo-s3-demo", then go to the [pangeo-s3-demo-bucket](https://s3.console.aws.amazon.com/s3/buckets/pangeo-s3-demo-bucket/?region=us-west-2).   You can create folders or drag and drop data using the GUI.
+
+   You can also move data from the command line using the AWS command line interface (CLI).  
