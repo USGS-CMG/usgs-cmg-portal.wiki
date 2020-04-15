@@ -24,8 +24,7 @@ Note: CHS requires access to the DOI Network.  That means you will need to be on
    infile = fsspec.open("s3://anaconda-public-datasets/iris/iris.csv", mode='rt', anon=True)
    with infile as f:
        df = pd.read_csv(f)
-   df
-
+   
    outfile = fsspec.open("s3://chs-pangeo-data-bucket/rsignell/testing/iris.csv", mode='wt', profile='default')
 
    with outfile as f:
