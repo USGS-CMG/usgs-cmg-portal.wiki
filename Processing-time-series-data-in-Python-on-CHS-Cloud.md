@@ -17,7 +17,7 @@ Note: CHS requires access to the DOI Network.  That means you will need to be on
 4. Explore your JupyterHub environment.  Open a terminal in either Jupyter interface and you can do bash shell commands like `df -h` and `ls -lR` to examine your environment.  Anything in /home/jovyan will be persisted, and you can use git or the direct upload feature in JupyterHub (drag and drop) to bring code and small datasets into the environment.  Some repos that work with the CHS Pangeo default environment are at: https://code.chs.usgs.gov/earthmap/notebooks, including the [Pangeo Tutorial](https://code.chs.usgs.gov/earthmap/notebooks/pangeo-tutorial).  Feel free to clone them to your directory. 
 
 5. Working with Cloud object storage buckets (S3).  The Pangeo data bucket is at `s3://chs-pangeo-data-bucket` and you have read/write access under your username.  Before you can use the bucket you need to open a terminal, install the `aws cli` and run `aws configure` supplying the amazon public and secret keys given you by CHS.  After this is done, you should be able to write data with code like this: 
-   ```
+   ```python
    import fsspec
    outfile = fsspec.open("s3://chs-pangeo-data-bucket/rsignell/testing/iris.csv", mode='wt', profile='default')
 
@@ -28,6 +28,6 @@ Note: CHS requires access to the DOI Network.  That means you will need to be on
    You can also move data from the command line using the AWS command line interface (CLI) from the terminal, either on the Pangeo JupyterHub, or your local workstation (as long as you are on the DOI network).
 
     For example, this should work:
-    ```
+    ```bash
     aws s3 cp 2561-A.nc s3://chs-pangeo-data-bucket/rsignell/ncfiles/2561-A.nc --profile default
     ```
