@@ -27,7 +27,7 @@ Note: CHS requires access to the DOI Network.  That means you will need to be on
 
    You can also move data from the command line using the AWS command line interface (CLI) from the terminal, either on the Pangeo JupyterHub, or your local workstation (as long as you are on the DOI network).
 
-For example, this should work:
+    For example, this should work:
     ```
     aws s3 cp 2561-A.nc s3://chs-pangeo-data-bucket/rsignell/ncfiles/2561-A.nc --profile default
     ```
