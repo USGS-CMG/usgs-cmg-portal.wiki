@@ -19,6 +19,13 @@ Note: CHS requires access to the DOI Network.  That means you will need to be on
 5. Working with Cloud object storage buckets (S3).  The Pangeo data bucket is at `s3://chs-pangeo-data-bucket` and you have read/write access under your username.  Before you can use the bucket you need to open a terminal, install the `aws cli` and run `aws configure` supplying the amazon public and secret keys given you by CHS.  After this is done, you should be able to write data with code like this: 
    ```python
    import fsspec
+   import xarray as xr
+
+   infile = fsspec.open("s3://anaconda-public-datasets/iris/iris.csv", mode='rt', anon=True)
+   with infile as f:
+       df = pd.read_csv(f)
+   df
+
    outfile = fsspec.open("s3://chs-pangeo-data-bucket/rsignell/testing/iris.csv", mode='wt', profile='default')
 
    with outfile as f:
