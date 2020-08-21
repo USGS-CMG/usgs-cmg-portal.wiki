@@ -25,7 +25,7 @@ and more to provide the required metadata for the model output. Here's the link 
 Note:
 1. Use **white space** instead of tabs to indent the fields in your YAML file. 
 2. To be picked up by the crawler, the name of the resulting NcML file has to start `00_dir` and end with `.ncml`, like `00_dir_roms.ncml`. 
-3. Make sure the variables you want to show up in the Portal do not have a `display` attribute set to `False`. 
+3. Make sure the variables you want to show up in the Portal *do not* have a `display` attribute set to `False`. 
 
 #### Running yaml2ncml remotely
 You can install `yaml2ncml` locally following the instructions on the [yaml2ncml page](https://github.com/USGS-CMG/yaml2ncml). Alternatively, you can do this remotely following the steps here.
