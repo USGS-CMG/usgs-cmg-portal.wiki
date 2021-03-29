@@ -25,7 +25,7 @@ Locate the usgs/Projects folder on the server and create a folder for your model
 ### 2. Add datasets to an existing THREDDS Data Server
 For each simulation that appears on the portal, you need: 
 1. NetCDF output files in a directory,
-2. An NcML file that starts with “00_dir” (e.g. “00_dir_roms.ncml”) to aggregate, standardize and describe the dataset.
+2. An NcML file that starts with `00_dir` (e.g. `00_dir_roms.ncml`) to aggregate, standardize and describe the dataset.
 
 For ROMS datasets, you can use a python script to generate the NcML from a YAML text file as input.  Editing the YAML is simpler than editing the NcML directly because you don't have to edit attributes for multiple variables. YAML file includes the following sections 
 * id 
