@@ -27,9 +27,10 @@ Note:
 2. To be picked up by the crawler, the name of the resulting NcML file has to start `00_dir` and end with `.ncml`, like `00_dir_roms.ncml`. 
 3. Make sure the variables you want to show up in the Portal *do not* have a `display` attribute set to `False`. 
 
-#### Running yaml2ncml remotely
+### If running yaml2ncml remotely
 You can install `yaml2ncml` locally following the instructions on the [yaml2ncml page](https://github.com/USGS-CMG/yaml2ncml). Alternatively, you can do this remotely following the steps here.
 
+##### For example: If working on Sand
 `yaml2ncml` is already installed on geoport and sand as part of the ioos python environment.  To make this your default environment when you login to sand and/or geoport, add this line to your `.bashrc`:
 ```
 export PATH=/home/usgs/miniconda/bin:$PATH && source activate IOOS
@@ -41,6 +42,10 @@ prepending /home/usgs/miniconda/envs/IOOS/bin to PATH
 (ioos)rsignell@sand:~$
 ```
 which means that you are using the ioos environment, and you can run the ``yaml2ncml`` command. 
+
+##### For example: If working on Poseidon
+
+`export PATH=/vortexfs1/share/usgs-share/Projects/yaml2ncml/bin:$PATH`
 
 ### 3. Add your simulation to the catalog of simulations
 This is an extra step to follow if for some reason you cannot place your files under the usgs/Projects folder. 
