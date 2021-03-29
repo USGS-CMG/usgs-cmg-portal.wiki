@@ -2,10 +2,7 @@ Usually the model outputs that are added to the portal are the ones that are als
 
 ![Model output release framework](https://github.com/zdefne-usgs/ocean-iso-metadata/blob/master/Model_output_release_schema.png?raw=true)
 
-Figure 1. Framework for publishing hydrodynamic model outputs. For more information see [here](https://github.com/zdefne-usgs/ocean-iso-metadata/wiki/1.-Publishing-hydrodynamic-model-output).
-
-
-The steps include: 
+These steps include: 
 1. Move your files to the usgs/Projects folder (where the published model outputs reside)
 2. Add datasets to an existing THREDDS Data Server (such as **Sand** and **Poseidon** servers) 
 3. Add your simulation to the catalog of simulations (that is served by the public facing **Geoport** server)
