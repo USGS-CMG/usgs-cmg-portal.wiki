@@ -1,4 +1,4 @@
-Usually the model outputs that are added to the portal are the ones that are also public data releases. The figure below shows our model output release framework. The steps on this page involves the following parts: adding data on a **Thredds Server** and serving it on the **USGS CMGP Portal**. For other parts such as creating the accompanying metadata see [the Ocean ISO Metadata Wiki](https://github.com/zdefne-usgs/ocean-iso-metadata/wiki/1.-Publishing-hydrodynamic-model-output).
+Usually the model outputs that are added to the portal are the ones that are also public data releases. The figure below shows our model output release framework. The steps on this page involves the following parts: adding data on a **Thredds Server** and serving it on the **USGS CMGP Portal**. For other parts such as creating the accompanying metadata see the [Ocean ISO Metadata Wiki](https://github.com/zdefne-usgs/ocean-iso-metadata/wiki/1.-Publishing-hydrodynamic-model-output).
 
 ![Model output release framework](https://github.com/zdefne-usgs/ocean-iso-metadata/blob/master/Model_output_release_schema.png?raw=true)
 
