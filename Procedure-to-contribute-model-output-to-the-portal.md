@@ -57,6 +57,7 @@ prepending /home/usgs/miniconda/envs/IOOS/bin to PATH
 which means that you are using the ioos environment, and you can run the ``yaml2ncml`` command. 
 
 #### Example 2: Remotely on Poseidon
+Run the following to use the already built binaries for yaml2ncml. Then you can run the ``yaml2ncml`` command from anywhere. 
 
 `export PATH=/vortexfs1/share/usgs-share/Projects/yaml2ncml/bin:$PATH`
 
