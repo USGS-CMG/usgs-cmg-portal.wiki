@@ -25,7 +25,7 @@
    ```
 1. Install packages required to jupyterlab into base environment
    ```
-   mamba install jupyterlab, jupyter-server-proxy, dask-labextension, ipywidgets, nb_conda_kernels, nodejs
+   mamba install jupyterlab jupyter-server-proxy dask-labextension ipywidgets nb_conda_kernels nodejs
    ```
 1. create password to login to jupyterlab
    ```
